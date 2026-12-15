@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXVORA STORE</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>NEXVORA STORE</h1>
+        <p>PREMIUM ONLINE SHOP</p>
+        <nav>
+            <a href="/">Асосӣ</a>
+            <a href="/cart">Сабад</a>
+            <a href="/admin">Админ</a>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>
+        © 2027 NEXVORA STORE
+    </footer>
+</body>
+</html>
