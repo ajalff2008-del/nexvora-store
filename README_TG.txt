@@ -9,21 +9,21 @@ NEXVORA STORE V1.0 — ДАСТУРИ ОҒОЗӢ
 
 2) Панели Admin:
    - Дар сайт Admin-ро пахш кун.
-   - Пароли аввалия: 12345
+   - Пароли аввалия: 20103112
    - Пеш аз истифодаи воқеӣ паролро иваз кун:
      ADMIN_PASSWORD=пароли_нави_қавӣ
 
 3) WhatsApp:
    - Рақамро дар формати байналмилалӣ, танҳо рақамҳо, гузор.
    - Дар Render Environment Variable соз:
-     WHATSAPP_NUMBER = 992XXXXXXXXX
+     WHATSAPP_NUMBER = 992111301210
 
 4) Барои Render:
    - Build Command: pip install -r requirements.txt
    - Start Command: gunicorn app:app
    - Дар Render Build Command: pip install -r requirements.txt
    - Start Command: gunicorn app:app
-   - Environment Variables: SECRET_KEY (генератсия), ADMIN_PASSWORD (пароли худ), WHATSAPP_NUMBER (992XXXXXXXXX).
+   - Environment Variables: SECRET_KEY (генератсия), ADMIN_PASSWORD (пароли худ), WHATSAPP_NUMBER (992111301210).
    - Файли render.yaml танзимоти намунавии Render-ро дорад.
 
 ЭЗОҲ:
