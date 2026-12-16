@@ -10,8 +10,8 @@ UPLOAD_DIR = os.path.join(APP_DIR, "static", "uploads")
 os.makedirs(UPLOAD_DIR, exist_ok=True)
 
 app = Flask(__name__)
-app.secret_key = os.environ.get("SECRET_KEY", "change-this-secret-key")
-ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "12345")
+app.secret_key = os.environ.get("SECRET_KEY", "jura2010jura2010")
+ADMIN_PASSWORD = os.environ.get("ADMIN_PASSWORD", "20103112")
 ALLOWED_EXTENSIONS = {"png", "jpg", "jpeg", "webp", "gif"}
 
 def db():
